@@ -110,7 +110,7 @@ const Projects = () => {
                 {/* Header */}
                 <div className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-black mb-4 tracking-tighter text-gray-900 dark:text-white">
-                        Featured Projects
+                        Projects
                     </h2>
                     <div className="w-24 h-2 bg-primary mx-auto rounded-full" />
                     <p className="text-gray-500 dark:text-gray-400 mt-4 font-medium">

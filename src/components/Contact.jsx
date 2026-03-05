@@ -45,7 +45,7 @@ const Contact = () => {
                                     <input
                                         type="text"
                                         className="w-full px-6 py-4 rounded-2xl bg-gray-50 dark:bg-white/5 border border-transparent focus:border-primary/50 outline-none transition-all font-bold text-gray-900 dark:text-white"
-                                        placeholder="John Doe"
+                                        placeholder="Enter You Name "
                                     />
                                 </div>
                                 <div className="space-y-3">
@@ -53,7 +53,7 @@ const Contact = () => {
                                     <input
                                         type="email"
                                         className="w-full px-6 py-4 rounded-2xl bg-gray-50 dark:bg-white/5 border border-transparent focus:border-primary/50 outline-none transition-all font-bold text-gray-900 dark:text-white"
-                                        placeholder="john@example.com"
+                                        placeholder="example.com"
                                     />
                                 </div>
                             </div>

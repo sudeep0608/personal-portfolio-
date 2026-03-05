@@ -122,11 +122,11 @@ const About = () => {
 
                 {/* Skills Section */}
                 <div id="skills" className="text-center mb-16">
-                    <h2 className="text-3xl md:text-5xl font-bold mb-4">Technical Skills</h2>
+                    <h2 className="text-3xl md:text-5xl font-bold mb-4">Skills</h2>
                     <div className="w-24 h-2 bg-primary mx-auto rounded-full mb-6"></div>
-                    <p className="text-gray-500 dark:text-gray-400 max-w-2xl mx-auto text-lg">
+                    {/* <p className="text-gray-500 dark:text-gray-400 max-w-2xl mx-auto text-lg">
                         The technologies and tools I use to bring ideas to life.
-                    </p>
+                    </p> */}
                 </div>
 
                 <div className="grid md:grid-cols-3 gap-8">

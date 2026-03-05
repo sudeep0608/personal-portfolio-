@@ -7,13 +7,13 @@ const Education = () => {
             degree: "Master of Computer Application",
             institution: "Rathinam Technical Campus",
             period: "2024-2026",
-            description: "Focused on advanced software engineering, cloud computing, and full-stack development.",
+            // description: "Focused on advanced software engineering, cloud computing, and full-stack development.",
         },
         {
             degree: "Bachelor of Computer Application",
             institution: "K.S.Rangasamy College of Arts and Science",
             period: "2021-2024",
-            description: "Foundation in computer science, database management, and web programming.",
+            // description: "Foundation in computer science, database management, and web programming.",
         },
     ];
 
